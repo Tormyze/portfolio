@@ -1,12 +1,14 @@
 import Image from "next/image";
+import heroFadeMask from "@/assets/hero/hero-fade-mask.svg";
+import whatsappIcon from "@/assets/hero/whatsapp.svg";
 import { Button } from "@/components/ui/Button";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { VoxelCube } from "@/components/VoxelCube";
 
 const maskStyle = {
-  maskImage: 'url("/icons/hero/hero-fade-mask.svg")',
+  maskImage: `url("${heroFadeMask.src}")`,
   maskRepeat: "no-repeat",
-  WebkitMaskImage: 'url("/icons/hero/hero-fade-mask.svg")',
+  WebkitMaskImage: `url("${heroFadeMask.src}")`,
   WebkitMaskRepeat: "no-repeat",
 };
 
@@ -67,7 +69,7 @@ export function Hero() {
             <Button href="#projetos">Ver Projetos</Button>
             <Button href="#contato" variant="outline">
               <Image
-                src="/icons/whatsapp.svg"
+                src={whatsappIcon}
                 alt=""
                 aria-hidden="true"
                 width={20}
