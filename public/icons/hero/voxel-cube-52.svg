@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Floating voxel 2">
+<path id="Top" opacity="0.31" d="M0 13L26 0L52 13L26 26L0 13Z" fill="#2563EB"/>
+<path id="Left" opacity="0.5" d="M0 13L26 26V52L0 39V13Z" fill="#2563EB"/>
+<path id="Right" opacity="0.76" d="M26 26L52 13V39L26 52V26Z" fill="#2563EB"/>
+</g>
+</svg>
