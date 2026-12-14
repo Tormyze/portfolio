@@ -1,4 +1,8 @@
 import Image from "next/image";
+import voxelCube24Blue from "@/assets/hero/voxel-cube-24-blue.svg";
+import voxelCube24Cyan from "@/assets/hero/voxel-cube-24-cyan.svg";
+import voxelCube36 from "@/assets/hero/voxel-cube-36.svg";
+import voxelCube52 from "@/assets/hero/voxel-cube-52.svg";
 import { cn } from "@/lib/utils";
 
 type VoxelVariant = "36" | "52" | "24-cyan" | "24-blue";
@@ -10,17 +14,17 @@ type VoxelCubeProps = {
 
 const voxelAssets: Record<
   VoxelVariant,
-  { height: number; src: string; width: number }
+  { height: number; src: typeof voxelCube36; width: number }
 > = {
-  "36": { src: "/icons/hero/voxel-cube-36.svg", width: 36, height: 36 },
-  "52": { src: "/icons/hero/voxel-cube-52.svg", width: 52, height: 52 },
+  "36": { src: voxelCube36, width: 36, height: 36 },
+  "52": { src: voxelCube52, width: 52, height: 52 },
   "24-cyan": {
-    src: "/icons/hero/voxel-cube-24-cyan.svg",
+    src: voxelCube24Cyan,
     width: 24,
     height: 24,
   },
   "24-blue": {
-    src: "/icons/hero/voxel-cube-24-blue.svg",
+    src: voxelCube24Blue,
     width: 24,
     height: 24,
   },
