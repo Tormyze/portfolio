@@ -22,8 +22,7 @@ Siga estritamente todas as regras abaixo em qualquer geração, edição ou refa
 ---
 
 ## 2. Classes Tailwind & Zero Valores Hard-Coded
-- Escreva **todos os estilos diretamente em `className`** usando utilitários padrão do Tailwind CSS e os tokens semânticos acima (`bg-canvas`, `bg-surface`, `bg-dark`, `bg-royal`, `text-support`, `font-display`, `font-sans`, `font-mono`, `.bg-grid-radial`).
-- **NÃO use valores hard-coded** de cores (ex: `bg-[#2563EB]`, `text-[#0F172A]`), fontes inline (`style={{ fontFamily: ... }}`) ou medidas arbitrárias desnecessárias quando houver equivalente nativo no Tailwind, como espaçamentos e posição.
+- Use sempre os tokens de cor e tipografia do globals.css (`bg-canvas`, `bg-surface`, `bg-dark`, `bg-royal`, `text-support`, `font-display`, `font-sans`, `font-mono`) — nunca use hexadecimais hard-coded (`#...`). Para tamanhos exatos do Figma que não existem na escala padrão do Tailwind (como `text-[56px]`, `leading-[1.1]`, `max-w-[580px]`, etc), use utilitários arbitrários do próprio Tailwind em `className`.
 
 ---
 
@@ -41,7 +40,7 @@ Siga estritamente todas as regras abaixo em qualquer geração, edição ou refa
 - Escreva código enxuto, legível, semântico e totalmente responsivo (mobile-first até desktop `max-w-[1200px]`).
 - **NÃO invente** seções, textos, copy, animações ou elementos visuais que não estejam explicitamente estipulados no prompt ou no design do Figma.
 - Mantenha componentes estáticos como **Server Components** por padrão; adicione `'use client'` apenas onde houver interatividade real (estado ou eventos).
-- Toda seção deve ser full-width (w-full) com um container interno centralizado para manter todas as seções alinhadas verticalmente (estipulado no componente `layout/Container.tsx`).
+- Toda seção deve ser full-width (w-full) e conter um container interno centralizado para manter todas as seções alinhadas verticalmente (estipulado no componente `layout/Container.tsx`).
 
 ---
 
@@ -55,7 +54,8 @@ portfolio/                 # Raiz do projeto
 ├── layout/                # Estrutura global (Header.tsx, Footer.tsx)
 ├── sections/              # Seções da Home (Hero.tsx, ProjectsSection.tsx, AboutBento.tsx, ContactCTA.tsx)
 ├── lib/                   # Utilitários (utils.ts do shadcn)
-└── public/                # Imagens e assets (public/images/...)
+├── assets/                # Ícones e vetores
+└── public/                # Imagens estáticas
 ```
 
 Caso seja necessário criar novos arquivos e você recomende criar/editar novas pastas para eles fora dessa arquitetura (ex: `types/` para interfaces TypeScript, `data/` para dados de API, etc), me pergunte e me explique o motivo antes de criá-las.
