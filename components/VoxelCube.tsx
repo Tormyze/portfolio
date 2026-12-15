@@ -1,8 +1,8 @@
 import Image from "next/image";
-import voxelCube24Blue from "@/assets/hero/voxel-cube-24-blue.svg";
-import voxelCube24Cyan from "@/assets/hero/voxel-cube-24-cyan.svg";
-import voxelCube36 from "@/assets/hero/voxel-cube-36.svg";
-import voxelCube52 from "@/assets/hero/voxel-cube-52.svg";
+import voxelCube24Blue from "@/assets/cubes/voxel-cube-24-blue.svg";
+import voxelCube24Cyan from "@/assets/cubes/voxel-cube-24-cyan.svg";
+import voxelCube36 from "@/assets/cubes/voxel-cube-36.svg";
+import voxelCube52 from "@/assets/cubes/voxel-cube-52.svg";
 import { cn } from "@/lib/utils";
 
 type VoxelVariant = "36" | "52" | "24-cyan" | "24-blue";

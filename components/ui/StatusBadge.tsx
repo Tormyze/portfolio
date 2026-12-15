@@ -1,5 +1,5 @@
 import Image from "next/image";
-import heroOnlineIndicator from "@/assets/hero/hero-online-indicator.svg";
+import heroOnlineIndicator from "@/assets/ui/status-indicator.svg";
 
 export function StatusBadge() {
   return (

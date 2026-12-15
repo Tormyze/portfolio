@@ -1,0 +1,42 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="82.1246" height="83.8315" viewBox="0 0 82.1246 83.8315" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Kernel">
+<rect id="Rectangle 4" x="24" y="25.0641" width="34" height="34" fill="white"/>
+<g id="Rectangle 13">
+<path d="M57 17.0645H59C63.4183 17.0645 67 20.6462 67 25.0645V26.0645H57V17.0645Z" fill="#0691D4"/>
+<mask id="stroke0_0_4" fill="white">
+<path d="M57 17.0645H59C63.4183 17.0645 67 20.6462 67 25.0645V26.0645H57V17.0645Z"/>
+</mask>
+<path d="M57 17.0645H59C63.4183 17.0645 67 20.6462 67 25.0645V26.0645H57V17.0645Z" stroke-width="4" stroke="#F8FAFC" mask="url(#stroke0_0_4)"/>
+</g>
+<g id="Rectangle 14">
+<path d="M57 58.0644H67V59.0644C67 63.4827 63.4183 67.0644 59 67.0644H57V58.0644Z" fill="#0691D4"/>
+<mask id="stroke1_0_4" fill="white">
+<path d="M57 58.0644H67V59.0644C67 63.4827 63.4183 67.0644 59 67.0644H57V58.0644Z"/>
+</mask>
+<path d="M57 58.0644H67V59.0644C67 63.4827 63.4183 67.0644 59 67.0644H57V58.0644Z" stroke-width="4" stroke="#F8FAFC" mask="url(#stroke1_0_4)"/>
+</g>
+<rect id="Rectangle 17" width="6" height="6" transform="matrix(0.681998 -0.731354 0.672084 0.740475 36.9232 42.1412)" fill="#0691D4"/>
+<rect id="Rectangle 18" width="6" height="6" transform="matrix(0.681998 -0.731354 0.672084 0.740475 9.21601e-05 42.3885)" fill="#F8FAFC"/>
+<rect id="Rectangle 19" width="6" height="6" transform="matrix(0.681998 -0.731354 0.672084 0.740475 74.0001 42.4523)" fill="#F8FAFC"/>
+<rect id="Rectangle 21" width="6" height="6" transform="matrix(0.681998 -0.731354 0.672084 0.740475 37.0001 79.3887)" fill="#F8FAFC"/>
+<rect id="Rectangle 20" width="6" height="6" transform="matrix(0.681998 -0.731354 0.672084 0.740475 37.0001 4.38816)" fill="#F8FAFC"/>
+<g id="Rectangle 15">
+<path d="M15 25.0641C15 20.6459 18.5817 17.0641 23 17.0641H25V26.0641H15V25.0641Z" fill="#0691D4"/>
+<mask id="stroke2_0_4" fill="white">
+<path d="M15 25.0641C15 20.6459 18.5817 17.0641 23 17.0641H25V26.0641H15V25.0641Z"/>
+</mask>
+<path d="M25 17.0641H23C18.5817 17.0641 15 20.6459 15 25.0641V26.0641H25V17.0641Z" stroke-width="4" stroke="#F8FAFC" mask="url(#stroke2_0_4)"/>
+</g>
+<g id="Rectangle 16">
+<path d="M15 58.0641H25V67.0641H23C18.5817 67.0641 15 63.4824 15 59.0641V58.0641Z" fill="#0691D4"/>
+<mask id="stroke3_0_4" fill="white">
+<path d="M15 58.0641H25V67.0641H23C18.5817 67.0641 15 63.4824 15 59.0641V58.0641Z"/>
+</mask>
+<path d="M15 58.0641H25V67.0641H23C18.5817 67.0641 15 63.4824 15 59.0641V58.0641Z" stroke-width="4" stroke="#F8FAFC" mask="url(#stroke3_0_4)"/>
+</g>
+<path id="Polygon 1" d="M29 42.0641L17 48.9923V35.1359L29 42.0641Z" fill="#2563EB"/>
+<path id="Polygon 2" d="M53 42.0641L65 35.1359V48.9923L53 42.0641Z" fill="#2563EB"/>
+<path id="Polygon 3" d="M41 54.0641L47.9282 66.0641H34.0718L41 54.0641Z" fill="#2563EB"/>
+<path id="Polygon 4" d="M41 30.0641L34.0718 18.0641L47.9282 18.0641L41 30.0641Z" fill="#2563EB"/>
+</g>
+</svg>

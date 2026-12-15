@@ -1,0 +1,34 @@
+[
+  {
+    "id": "01",
+    "title": "Cheffe",
+    "description": "Plataforma completa de gestão gastronômica e cadastro de receitas com experiência fluida.",
+    "coverImage": "/images/cheffe.png",
+    "liveUrl": "https://cheffe-smoky.vercel.app/",
+    "repoUrl": "https://github.com/Tormyze/cheffe"
+  },
+  {
+    "id": "02",
+    "title": "Beat Store",
+    "description": "Catálogo digital de beats com redirecionamento para explorar instrumentais antes da compra.",
+    "coverImage": "/images/beat-store.png",
+    "liveUrl": "https://tormyze.github.io/beat-store/",
+    "repoUrl": "https://github.com/Tormyze/beat-store"
+  },
+  {
+    "id": "03",
+    "title": "Weather App",
+    "description": "Previsão do tempo com condições atuais em qualquer lugar do mundo em uma interface clara.",
+    "coverImage": "/images/weather-app.png",
+    "liveUrl": "https://weather-app-lake-nu-39.vercel.app/",
+    "repoUrl": "https://github.com/Tormyze/weather-app"
+  },
+  {
+    "id": "04",
+    "title": "To Do List",
+    "description": "Lista de tarefas responsiva construída como um sistema para anotar atividades de forma facilitada.",
+    "coverImage": "/images/to-do-list.png",
+    "liveUrl": "https://react-to-do-list-nine-opal.vercel.app/",
+    "repoUrl": "https://github.com/Tormyze/todo-list"
+  }
+]

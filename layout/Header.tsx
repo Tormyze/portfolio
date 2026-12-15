@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { Container } from "./Container";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
@@ -57,35 +58,36 @@ export function Header() {
   const [activeItem, setActiveItem] = useState<string | null>(null);
 
   return (
-    <header className="relative z-30 flex h-16 w-full items-center justify-between bg-canvas pr-4 pl-5 md:pl-0">
-      <a
-        href="#inicio"
-        aria-label="Tormyze - início"
-        className="flex h-8 w-34 shrink-0 items-center"
-      >
-        <Image
-          src="/logo/tormyze_full.png"
-          alt=""
-          width={857}
-          height={201}
-          priority
-          className="h-8 w-34 object-contain"
-        />
-      </a>
-
-      <nav
-        aria-label="Navegação principal"
-        className="ml-auto hidden h-full shrink-0 items-center gap-6 px-2 md:flex"
-      >
-        {navigation.map((item) => (
-          <NavItem
-            key={item.label}
-            {...item}
-            active={activeItem === item.label}
-            onSelect={() => setActiveItem(item.label)}
+    <Container>
+      <header className="relative z-30 flex h-16 w-full items-center justify-between bg-canvas pr-4 pl-5 md:pl-0">
+        <a
+          href="#inicio"
+          aria-label="Tormyze - início"
+          className="flex h-8 w-34 shrink-0 items-center"
+        >
+          <Image
+            src="/logo/tormyze-full.png"
+            alt=""
+            width={857}
+            height={201}
+            preload
+            className="h-8 w-34 object-contain"
           />
-        ))}
-      </nav>
-    </header>
+        </a>
+        <nav
+          aria-label="Navegação principal"
+          className="ml-auto hidden h-full shrink-0 items-center gap-6 px-2 md:flex"
+        >
+          {navigation.map((item) => (
+            <NavItem
+              key={item.label}
+              {...item}
+              active={activeItem === item.label}
+              onSelect={() => setActiveItem(item.label)}
+            />
+          ))}
+        </nav>
+      </header>
+    </Container>
   );
 }
