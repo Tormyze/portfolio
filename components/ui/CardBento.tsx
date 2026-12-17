@@ -5,6 +5,7 @@ type CardBentoProps = {
   children: ReactNode;
   variant?: "surface" | "dark";
   className?: string;
+  as?: "article" | "div";
 };
 
 export function CardBento({

@@ -1,31 +1,10 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import {
-  SiDocker,
-  SiFigma,
-  SiGit,
-  SiNodedotjs,
-  SiPostgresql,
-  SiPrisma,
-  SiReact,
-  SiTailwindcss,
-  SiTypescript,
-} from "react-icons/si";
 import { TechPill } from "@/components/ui/TechPill";
+import { technologies } from "@/data/stack";
+import { Reveal } from "@/hooks/Reveal";
 import { Container } from "@/layout/Container";
-
-const technologies = [
-  { label: "TypeScript", icon: SiTypescript },
-  { label: "React", icon: SiReact },
-  { label: "Node.js", icon: SiNodedotjs },
-  { label: "TailwindCss", icon: SiTailwindcss },
-  { label: "PostgreSQL", icon: SiPostgresql },
-  { label: "Prisma", icon: SiPrisma },
-  { label: "Docker", icon: SiDocker },
-  { label: "Figma", icon: SiFigma },
-  { label: "Git", icon: SiGit },
-];
 
 export function StackCarousel() {
   const trackRef = useRef<HTMLDivElement>(null);
@@ -89,7 +68,11 @@ export function StackCarousel() {
       className="w-full bg-canvas py-6"
     >
       <Container>
-        <div className="relative flex h-22 w-full items-center overflow-hidden">
+        <Reveal
+          variant="up"
+          delay={150}
+          className="relative flex h-22 w-full items-center overflow-hidden"
+        >
           <div
             ref={trackRef}
             className="absolute inset-y-0 left-0 flex w-max items-center"
@@ -98,24 +81,16 @@ export function StackCarousel() {
               ref={firstSetRef}
               className="flex shrink-0 items-center gap-10 pr-10"
             >
-              {technologies.map((technology) => (
-                <TechPill
-                  key={technology.label}
-                  icon={technology.icon}
-                  label={technology.label}
-                />
+              {technologies.map(({ label, Icon }) => (
+                <TechPill key={label} icon={Icon} label={label} />
               ))}
             </div>
             <div
               aria-hidden="true"
               className="flex shrink-0 items-center gap-10 pr-10"
             >
-              {technologies.map((technology) => (
-                <TechPill
-                  key={technology.label}
-                  icon={technology.icon}
-                  label={technology.label}
-                />
+              {technologies.map(({ label, Icon }) => (
+                <TechPill key={label} icon={Icon} label={label} />
               ))}
             </div>
           </div>
@@ -128,7 +103,7 @@ export function StackCarousel() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-y-0 right-0 z-10 w-40 bg-linear-to-l from-canvas to-transparent"
           />
-        </div>
+        </Reveal>
       </Container>
     </section>
   );

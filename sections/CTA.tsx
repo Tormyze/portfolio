@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { MouseEvent } from "react";
 import { Check, Copy } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
+import { Reveal } from "@/hooks/Reveal";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/layout/Container";
 
@@ -44,9 +45,8 @@ export function CTA() {
     <section
       id="contato"
       aria-labelledby="contact-title"
-      className="relative w-full overflow-hidden bg-dark"
+      className="relative w-full overflow-hidden bg-dark scroll-mt-15"
     >
-
       {/* Iluminação radial full-bleed atrás da coluna dos botões */}
       <div
         aria-hidden="true"
@@ -55,7 +55,12 @@ export function CTA() {
 
       <Container className="relative z-10 px-5 min-[1200px]:px-0">
         <div className="relative flex min-h-87 w-full flex-col items-start justify-between gap-10 py-12 min-[1100px]:h-87 min-[1100px]:flex-row min-[1100px]:items-center min-[1100px]:px-12 min-[1100px]:py-20">
-          <div className="relative z-10 flex w-full max-w-155 flex-col items-start gap-3.5">
+          {/* Conteúdo da esquerda -> animate-left */}
+          <Reveal
+            variant="left"
+            delay={0}
+            className="relative z-10 flex w-full max-w-155 flex-col items-start gap-3.5"
+          >
             <h2
               id="contact-title"
               className="max-w-119 font-display text-[36px] leading-[1.2] font-bold tracking-[-0.02em] text-canvas"
@@ -64,13 +69,19 @@ export function CTA() {
             </h2>
             <p className="text-base leading-6 text-canvas/60">
               Disponível para projetos freelance sob medida e oportunidades em
-              Engenharia de Software. Escolha o canal mais rápido para falarmos.
+              Engenharia de Software. Me chame no canal mais rápido — respondo
+              em poucas horas.
             </p>
-          </div>
+          </Reveal>
 
-          <div className="relative z-10 flex w-full flex-col gap-3 min-[1100px]:w-75 min-[1100px]:shrink-0">
+          {/* Coluna dos botões -> animate-right */}
+          <Reveal
+            variant="right"
+            delay={160}
+            className="relative z-10 flex w-full flex-col gap-3 min-[1100px]:w-75 min-[1100px]:shrink-0"
+          >
             <Button
-              href="https://wa.me/5534999999999"
+              href="https://wa.me/5534998379824"
               target="_blank"
               rel="noreferrer"
               className="h-14 w-full rounded-lg bg-green px-4 font-sans text-[15px] leading-5 font-semibold text-canvas focus-visible:ring-green"
@@ -108,7 +119,7 @@ export function CTA() {
                   ? "Falha ao copiar"
                   : email}
             </Button>
-          </div>
+          </Reveal>
 
           {/* Voxels decorativos nos cantos do Container */}
           <div
