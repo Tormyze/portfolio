@@ -1,9 +1,10 @@
 import { Header } from "@/layout/Header";
+import { Hero } from "@/sections/Hero";
+import { StackCarousel } from "@/sections/StackCarousel";
+import { Projects } from "@/sections/Projects";
 import { About } from "@/sections/About";
 import { CTA } from "@/sections/CTA";
-import { Hero } from "@/sections/Hero";
-import { Projects } from "@/sections/Projects";
-import { StackCarousel } from "@/sections/StackCarousel";
+import { Footer } from "@/layout/Footer";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <About />
         <CTA />
       </main>
+      <Footer />
     </>
   );
 }
