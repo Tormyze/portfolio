@@ -33,7 +33,7 @@ export function About() {
     <section
       id="sobre"
       aria-labelledby="about-title"
-      className="relative w-full overflow-x-clip bg-canvas py-24"
+      className="relative w-full overflow-x-clip bg-canvas py-24 mb-15"
     >
       <Container className="relative z-10 gap-12 px-5 min-[1200px]:px-0">
         <VoxelCube
@@ -59,6 +59,14 @@ export function About() {
         <VoxelCube
           variant="36"
           className="left-311 top-146.75 hidden xl:block"
+        />
+        <VoxelCube
+          variant="52"
+          className="left-82.5 -bottom-25 hidden lg:block"
+        />
+        <VoxelCube
+          variant="52"
+          className="right-82.5 -bottom-25 hidden lg:block"
         />
         <header className="w-full">
           <h2
