@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import "lenis/dist/lenis.css";
+import { SmoothScroll } from "@/hooks/SmoothScroll";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -50,7 +52,9 @@ export default function RootLayout({
       className={cn(spaceGrotesk.variable, inter.variable, jetbrainsMono.variable, "font-sans")}
     >
       <body className="min-h-screen bg-canvas text-[#0F172A] antialiased selection:bg-royal selection:text-white">
-        {children}
+        <SmoothScroll>
+          {children}
+        </SmoothScroll>
       </body>
     </html>
   );
