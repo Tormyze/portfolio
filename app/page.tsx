@@ -1,5 +1,6 @@
 import { Header } from "@/layout/Header";
 import { About } from "@/sections/About";
+import { CTA } from "@/sections/CTA";
 import { Hero } from "@/sections/Hero";
 import { Projects } from "@/sections/Projects";
 import { StackCarousel } from "@/sections/StackCarousel";
@@ -13,6 +14,7 @@ export default function Home() {
         <StackCarousel />
         <Projects />
         <About />
+        <CTA />
       </main>
     </>
   );
