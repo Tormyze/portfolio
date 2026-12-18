@@ -6,7 +6,7 @@ Um **Portfólio Full-Stack** moderno, responsivo e de alto impacto construído c
 
 ![Thumb](https://github.com/user-attachments/assets/73050cd3-a8d4-49a6-94a5-308a39e0c9b9)
 
-🔗 Acesse o projeto online: [Portfólio](https://portfolio-tormyzedev.vercel.app)
+🔗 Acesse o projeto online: [Portfólio](https://portfolio-delta-virid-61.vercel.app)
 
 ---
 
