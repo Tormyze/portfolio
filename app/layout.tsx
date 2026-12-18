@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tormyze.vercel.app"),
+  metadataBase: new URL("https://portfolio-tormyzedev.vercel.app"),
   title: "Paulo Júnior (@tormyze) | Desenvolvedor Full Stack",
   description:
     "Desenvolvedor Full Stack focado em interfaces limpas, arquitetura sólida e produtos digitais de alto impacto.",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "Paulo Júnior (@tormyze) | Desenvolvedor Full Stack",
     description:
       "Transformando ideias em produtos digitais escaláveis com foco em UI/UX e engenharia de ponta a ponta.",
-    url: "https://tormyze.vercel.app",
+    url: "https://portfolio-tormyzedev.vercel.app",
     siteName: "Tormyze Dev",
     locale: "pt_BR",
     type: "website",
