@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⚡ Tormyze — Developer Portfolio
 
-## Getting Started
+> 🔗 Documento em [Português BR](./README.pt-br.md)
 
-First, run the development server:
+A modern, responsive, and high-impact **Full-Stack Developer Portfolio** built with Next.js, TypeScript, and Tailwind CSS.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Thumb](https://github.com/user-attachments/assets/73050cd3-a8d4-49a6-94a5-308a39e0c9b9)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🔗 Access the live project: [Portfolio](https://portfolio-delta-virid-61.vercel.app)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 About the Project
 
-## Learn More
+**Tormyze** is the personal portfolio of **Paulo Júnior (@tormyze)**, designed to showcase real-world software engineering projects, product vision, and end-to-end development capabilities.
 
-To learn more about Next.js, take a look at the following resources:
+Built with **Next.js (App Router)**, **React**, **TypeScript**, and **Tailwind CSS**, the interface combines a luminous **HUD / Voxel** visual language with modular component architecture, smooth 60fps CSS micro-interactions, and mobile-first responsiveness down to `320px`. The application is deployed on **Vercel**.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+> 📌 **Project Status:** Production-ready v1 deployed on **Vercel**.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 Design System & AI-Assisted Workflow
 
-## Deploy on Vercel
+The project follows a hybrid **Figma + Code** workflow grounded in a custom HUD/Voxel Design System:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Visual Identity & Tokens:** Built on an Ice White (`#F8FAFC`) and Pure White (`#FFFFFF`) surface system with Deep Navy (`#0F172A`) typography, Royal Blue (`#2563EB`) and Support Cyan (`#0691D4`) accents, isometric translucent SVG voxels, and Cartesian background grids.
+- **Typography Scale:** Combines **Space Grotesk** for display headings, **Inter** for clean body copy, and **JetBrains Mono** for HUD tags and status readouts.
+- **AI-Assisted Engineering:** **Gemini** and **GitHub Copilot** supported layout structuring, custom CSS keyframe animations, responsive refinements, and accessibility compliance.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 Project Goals
+
+Deliver a fast, memorable, and conversion-focused portfolio that bridges UI/UX craftsmanship with solid software engineering—making it effortless for freelance clients and engineering recruiters to explore featured work and start a conversation.
+
+## 🛠️ Technologies & Tools
+
+**Languages**, **frameworks**, and **tools** used to build this project:
+
+![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs)
+![React](https://img.shields.io/badge/React-black?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-black?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-black?logo=tailwindcss)
+![Lucide Icons](https://img.shields.io/badge/Lucide_Icons-black?logo=lucide)
+![React Icons](https://img.shields.io/badge/React_Icons-black?logo=react)
+![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
+![Figma](https://img.shields.io/badge/Figma-black?logo=figma)
+![Git](https://img.shields.io/badge/Git-black?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)
+
+## ✨ Features
+
+- [x] **Interactive Hero Section:** Staggered entrance animations, 3D-flipping headline keywords (`FlipWords`), live radar status indicator (`StatusDot`), and floating isometric `VoxelCube` elements;
+- [x] **Infinite Tech Stack Marquee:** Smooth, hardware-accelerated infinite ticker (`StackCarousel`) with radial edge-fade masks and centralized stack data (`data/stack.ts`);
+- [x] **Projects Showcase (`2x2` Voxel Grid):** Featured projects (`Cheffe`, `Beat Store`, `Weather App`, and more) framed by directional pixel-materialization borders and a central `Kernel` anchor;
+- [x] **Asymmetric Bento Grid ("About"):** End-to-end engineering metrics, overlapping cutout portrait, concentric radar badge (`+10 Projects`), rotating 3D-flip tech dock (`StackDock`), and core service pillars;
+- [x] **Frictionless Contact & Mobile UX:** Smart auto-hiding sticky header with mobile dropdown menu, one-click email copy with live feedback, direct WhatsApp CTA, and full `prefers-reduced-motion` support.
