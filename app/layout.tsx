@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
-import "./globals.css";
-import { cn } from "@/lib/utils";
+import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "lenis/dist/lenis.css";
 import { SmoothScroll } from "@/hooks/SmoothScroll";
+import { cn } from "@/lib/utils";
+import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -27,6 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tormyze.vercel.app"),
   title: "Paulo Júnior (@tormyze) | Desenvolvedor Full Stack",
   description:
     "Desenvolvedor Full Stack focado em interfaces limpas, arquitetura sólida e produtos digitais de alto impacto.",
@@ -38,6 +39,21 @@ export const metadata: Metadata = {
     siteName: "Tormyze Dev",
     locale: "pt_BR",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Paulo Júnior (@tormyze) — Portfólio Desenvolvedor Full Stack",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Paulo Júnior (@tormyze) | Desenvolvedor Full Stack",
+    description:
+      "Transformando ideias em produtos digitais escaláveis com foco em UI/UX e engenharia de ponta a ponta.",
+    images: ["/og-image.png"],
   },
 };
 
@@ -49,12 +65,15 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={cn(spaceGrotesk.variable, inter.variable, jetbrainsMono.variable, "font-sans")}
+      className={cn(
+        spaceGrotesk.variable,
+        inter.variable,
+        jetbrainsMono.variable,
+        "font-sans",
+      )}
     >
       <body className="min-h-screen bg-canvas text-[#0F172A] antialiased selection:bg-royal selection:text-white">
-        <SmoothScroll>
-          {children}
-        </SmoothScroll>
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   );
