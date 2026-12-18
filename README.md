@@ -6,7 +6,7 @@ A modern, responsive, and high-impact **Full-Stack Developer Portfolio** built w
 
 ![Thumb](https://github.com/user-attachments/assets/73050cd3-a8d4-49a6-94a5-308a39e0c9b9)
 
-🔗 Access the live project: [Portfolio](https://portfolio-delta-virid-61.vercel.app)
+🔗 Access the live project: [Portfolio](https://portfolio-tormyzedev.vercel.app)
 
 ---
 
