@@ -65,7 +65,7 @@ export function StackCarousel() {
   return (
     <section
       aria-label="Tecnologias que utilizo"
-      className="w-full bg-canvas py-6"
+      className="w-full bg-canvas py-2 xl:py-6"
     >
       <Container>
         <Reveal

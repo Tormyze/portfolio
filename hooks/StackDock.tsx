@@ -48,7 +48,7 @@ export function StackDock() {
   }, []);
 
   return (
-    <div className="flex w-full items-center justify-between gap-2">
+    <div className="flex w-full items-center justify-between gap-1 min-[380px]:gap-2">
       {slots.map((slot, slotIndex) => {
         const CurrentIcon = technologies[slot.current].Icon;
         const currentLabel = technologies[slot.current].label;
@@ -61,20 +61,20 @@ export function StackDock() {
             role="img"
             aria-label={currentLabel}
             title={currentLabel}
-            className="group relative grid size-9 shrink-0 place-items-center overflow-hidden rounded-xl border border-slate-500/60 bg-canvas transition-colors duration-200 hover:border-royal"
+            className="group relative grid size-8 min-[380px]:size-9 shrink-0 place-items-center overflow-hidden rounded-lg min-[380px]:rounded-xl border border-slate-500/60 bg-canvas transition-colors duration-200 hover:border-royal"
           >
             {PreviousIcon && slot.flipKey > 0 && (
               <PreviousIcon
                 key={`out-${slot.flipKey}`}
                 aria-hidden="true"
-                className="pointer-events-none col-start-1 row-start-1 size-4 text-dark transition-colors duration-200 group-hover:text-royal animate-icon-out"
+                className="pointer-events-none col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark transition-colors duration-200 group-hover:text-royal animate-icon-out"
               />
             )}
 
             <CurrentIcon
               key={`in-${slot.flipKey}`}
               aria-hidden="true"
-              className={`col-start-1 row-start-1 size-4 text-dark transition-colors duration-200 group-hover:text-royal ${
+              className={`col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark transition-colors duration-200 group-hover:text-royal ${
                 slot.flipKey > 0 ? "animate-icon-in" : ""
               }`}
             />
