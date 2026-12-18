@@ -18,18 +18,11 @@ export function StackCarousel() {
       return;
     }
 
-    const motionPreference = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    );
     let animation: Animation | undefined;
 
     const startAnimation = () => {
       animation?.cancel();
       animation = undefined;
-
-      if (motionPreference.matches) {
-        return;
-      }
 
       const distance = firstSet.getBoundingClientRect().width;
 
@@ -52,12 +45,10 @@ export function StackCarousel() {
 
     const resizeObserver = new ResizeObserver(startAnimation);
     resizeObserver.observe(firstSet);
-    motionPreference.addEventListener("change", startAnimation);
     startAnimation();
 
     return () => {
       resizeObserver.disconnect();
-      motionPreference.removeEventListener("change", startAnimation);
       animation?.cancel();
     };
   }, []);
@@ -75,11 +66,11 @@ export function StackCarousel() {
         >
           <div
             ref={trackRef}
-            className="absolute inset-y-0 left-0 flex w-max items-center"
+            className="absolute inset-y-0 left-0 flex w-max items-center will-change-transform"
           >
             <div
               ref={firstSetRef}
-              className="flex shrink-0 items-center gap-10 pr-10"
+              className="flex shrink-0 items-center gap-8 sm:gap-10 pr-8 sm:pr-10"
             >
               {technologies.map(({ label, Icon }) => (
                 <TechPill key={label} icon={Icon} label={label} />
@@ -87,7 +78,7 @@ export function StackCarousel() {
             </div>
             <div
               aria-hidden="true"
-              className="flex shrink-0 items-center gap-10 pr-10"
+              className="flex shrink-0 items-center gap-8 sm:gap-10 pr-8 sm:pr-10"
             >
               {technologies.map(({ label, Icon }) => (
                 <TechPill key={label} icon={Icon} label={label} />
@@ -97,11 +88,11 @@ export function StackCarousel() {
 
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-40 bg-linear-to-r from-canvas to-transparent"
+            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 sm:w-24 lg:w-40 bg-linear-to-r from-canvas to-transparent"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-40 bg-linear-to-l from-canvas to-transparent"
+            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 sm:w-24 lg:w-40 bg-linear-to-l from-canvas to-transparent"
           />
         </Reveal>
       </Container>

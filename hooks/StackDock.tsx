@@ -67,14 +67,14 @@ export function StackDock() {
               <PreviousIcon
                 key={`out-${slot.flipKey}`}
                 aria-hidden="true"
-                className="pointer-events-none col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark transition-colors duration-200 group-hover:text-royal animate-icon-out"
+                className="pointer-events-none col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark opacity-0 motion-reduce:hidden transition-colors duration-200 group-hover:text-royal animate-icon-out"
               />
             )}
 
             <CurrentIcon
               key={`in-${slot.flipKey}`}
               aria-hidden="true"
-              className={`col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark transition-colors duration-200 group-hover:text-royal ${
+              className={`col-start-1 row-start-1 size-3.5 min-[380px]:size-4 text-dark opacity-100 transition-colors duration-200 group-hover:text-royal ${
                 slot.flipKey > 0 ? "animate-icon-in" : ""
               }`}
             />

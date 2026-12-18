@@ -37,7 +37,7 @@ export function FlipWords({
         <span
           key={`out-${previousIndex}-${currentIndex}`}
           aria-hidden="true"
-          className="pointer-events-none col-start-1 row-start-1 inline-block whitespace-nowrap animate-word-out"
+          className="pointer-events-none col-start-1 row-start-1 inline-block whitespace-nowrap opacity-0 motion-reduce:hidden animate-word-out"
         >
           {words[previousIndex]}
         </span>
@@ -47,7 +47,7 @@ export function FlipWords({
       <span
         key={`in-${currentIndex}`}
         className={cn(
-          "col-start-1 row-start-1 inline-block whitespace-nowrap",
+          "col-start-1 row-start-1 inline-block whitespace-nowrap opacity-100",
           previousIndex !== null && "animate-word-in",
         )}
       >
