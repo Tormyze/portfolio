@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
@@ -20,6 +23,34 @@ export function ProjectCard({
   liveUrl = "#",
   repoUrl = "#",
 }: ProjectCardProps) {
+  const [isExpanded, setIsExpanded] = useState(false);
+  const [hasOverflow, setHasOverflow] = useState(false);
+  const descRef = useRef<HTMLParagraphElement>(null);
+
+  useEffect(() => {
+    const el = descRef.current;
+    if (!el) return;
+
+    const measure = () => {
+      if (isExpanded) return;
+      // Com line-clamp-2 ativo, scrollHeight > clientHeight indica que houve corte real
+      setHasOverflow(el.scrollHeight - el.clientHeight > 2);
+    };
+
+    const rafId = requestAnimationFrame(measure);
+    document.fonts?.ready.then(measure);
+
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      observer.disconnect();
+    };
+  }, [description, isExpanded]);
+
+  const showToggle = hasOverflow || isExpanded;
+
   return (
     <article className="group w-full max-w-145 overflow-hidden rounded border-4 border-canvas bg-dark transition-transform duration-300">
       <a
@@ -42,9 +73,42 @@ export function ProjectCard({
       </a>
 
       <div className="flex min-h-25.5 flex-col justify-between gap-3 bg-surface px-5 py-4">
-        <p className="line-clamp-2 text-sm leading-normal text-dark">
-          {description}
-        </p>
+        <div
+          onClick={showToggle ? () => setIsExpanded((prev) => !prev) : undefined}
+          role={showToggle ? "button" : undefined}
+          tabIndex={showToggle ? 0 : undefined}
+          aria-expanded={showToggle ? isExpanded : undefined}
+          onKeyDown={
+            showToggle
+              ? (e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    setIsExpanded((prev) => !prev);
+                  }
+                }
+              : undefined
+          }
+          className={`flex w-full flex-col items-start gap-1 text-left ${
+            showToggle
+              ? "cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal focus-visible:ring-offset-2"
+              : ""
+          }`}
+        >
+          <p
+            ref={descRef}
+            className={`w-full text-sm leading-normal text-dark ${
+              isExpanded ? "" : "line-clamp-2"
+            }`}
+          >
+            {description}
+          </p>
+
+          {showToggle && (
+            <span className="inline-flex items-center gap-0.5 font-mono text-[10px] font-medium text-dark/50 transition-colors">
+              {isExpanded ? "MENOS" : "LER MAIS"}
+            </span>
+          )}
+        </div>
 
         <div className="flex items-center justify-between gap-4 font-mono font-medium leading-3.5">
           <span className="shrink-0 text-[10px] text-green">SYS // {id}</span>
