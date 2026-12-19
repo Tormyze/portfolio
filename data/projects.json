@@ -29,6 +29,6 @@
     "description": "Gerenciador de tarefas interativo com estilização moderna, persistência de dados e foco em produtividade diária.",
     "coverImage": "/images/to-do-list.png",
     "liveUrl": "https://react-to-do-list-nine-opal.vercel.app/",
-    "repoUrl": "https://github.com/Tormyze/todo-list"
+    "repoUrl": "https://github.com/Tormyze/react-to-do-list"
   }
 ]
